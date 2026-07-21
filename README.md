@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am project builder
+i am project builder in both Software and hardware field
 
 
 ## 🌐 Socials:
