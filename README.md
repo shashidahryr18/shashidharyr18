@@ -1,6 +1,9 @@
-# 💫 About Me:
- 
-# Hi, I'm Shashidhar Y R from B.Tech Information and Communication Technology (ICT) student at Marwadi University with a strong passion for Software Development, Artificial Intelligence, and Embedded Systems. I enjoy designing and building scalable applications that combine clean engineering practices with innovative technologies to solve real-world problems.
+# Hi, I'm Shashidhar Y R 👋
+
+**B.Tech ICT Student at Marwadi University | Google Student Ambassador | Full-Stack & Embedded Systems Enthusiast**
+
+I build full-stack web applications, solve algorithmic problems in C++, and work on hardware/networking projects ranging from AVR microcontrollers to Cisco Packet Tracer simulations.
+
 - 🎓 Pursuing **B.Tech in Information & Communication Technology (ICT)** at Marwadi University, Rajkot
 - 🌟 **Google Student Ambassador**
 - 💻 Focused on **Full-Stack Web Development**, **Data Structures & Algorithms (C++)**, **Digital Signal & Image Processing**, and **Embedded Systems**
@@ -34,22 +37,13 @@
 - **[Digital Signal & Image Processing](https://github.com/shashidahryr18/Digital-Signal-and-Image-Processing18)** — Python & Jupyter implementations of FFT, FIR/IIR filter design, spatial/frequency filtering, and morphological image processing.
 - **[Hotel Network Management System](https://github.com/shashidahryr18/Hotel-Network-Management-System-)** — Multi-department hotel network topology in Cisco Packet Tracer featuring VLANs, Router-on-a-Stick, DHCP, and WPA2-PSK security.
 - **[Online Voting System](https://github.com/shashidahryr18/Online-Voting-System)** — Web-based voting application built with PHP, HTML, CSS, and SQL.
-- **[Python Fundamentals & Cryptography](
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/it_z_shashi_18) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/in/shashidharyr18) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashidhargowda579@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=plastic&logo=r&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=plastic&logo=angularjs&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shashidhar18&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=shashidhar18&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shashidhar18&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shashidhar18&theme=default&no-frame=false&no-bg=false&margin-w=4)
+- **[Python Fundamentals & Cryptography](https://github.com/shashidahryr18/Python-fundamentals)** — Lab implementations covering OOP, classical ciphers, digital signatures, and NumPy/SciPy signal processing.
+- **[Data Structures in C++](https://github.com/shashidahryr18/Data-structure-in-c-)** & **[LeetCode Solutions](https://github.com/shashidahryr18/Shashidhar-Leet-Code)** — Algorithmic problem-solving and core DSA implementations in C++.
+- **[Obstacle Avoiding Robot](https://github.com/shashidahryr18/my-first-project)** — Embedded C robotics project built with Arduino/AVR microcontrollers.
 
 ---
-[![](https://komarev.com/ghpvc/?username=shashidhar18&icon=10&color=6)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 📊 GitHub Stats
+
+![Shashidhar's GitHub stats](https://github-readme-stats.vercel.app/api?username=shashidahryr18&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashidahryr18&layout=compact&theme=tokyonight)
