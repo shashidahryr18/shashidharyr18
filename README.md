@@ -10,36 +10,7 @@ I'm an Information & Communication Technology undergraduate at **Marwadi Univers
 - 🤖 Google Student Ambassador 2026
 - 🔐 Interested in Cybersecurity, Open Source, and Embedded Systems.
 - 🎯 Focused on building real-world projects and continuously improving my technical skills.
-
----
-
-## 💻 Technical Skills
-
-**Programming Languages**
-
-
-
-
-\
-
-
-**Web Development & Database**
-
-
-
-\
-
-
-**Tools & Technologies**
-
-
-
-
-
-\
-
-
----
+----
 
 ## 🚀 Featured Projects
 
